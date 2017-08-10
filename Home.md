@@ -1,4 +1,4 @@
-##How to enable the Type Provider: 
+## How to enable the Type Provider: 
 
 
 You only need to build the project as to obtain a compiled version of the provider 
