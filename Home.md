@@ -34,6 +34,7 @@ Do the following:
 * Clone/download https://github.com/Lleutch/ScribbleApi
 * From the command line run the command : 
     `.\local.cmd` 
+
 **Prerequisites** curl
 
 ## Examples
