@@ -1,7 +1,7 @@
 ## How to enable the Type Provider: 
 
 
-You only need to build the project as to obtain a compiled version of the provider 
+Build the project as to obtain a compiled version of the provider 
 (Sast.dll). You need that in order to reference the type provider. 
 Open Sast.sln in Visual Studio and build the solution. 
 
