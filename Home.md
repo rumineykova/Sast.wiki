@@ -18,7 +18,7 @@ Navigate to Tools/Online, then search for "NuGet Package Manager for Visual Stud
 If you have a problem with the packages, all needed packages are in packet.references (Click Manage NuGetPackages from the solution file and install the needed package). 
 
 
-## How to use the type Provider: 
+## How to use the Type Provider: 
 **Option 1: ScribbleSource.FILE**
 as a first parameter give a file containing an fsm obtained from projecting the protocol
 
