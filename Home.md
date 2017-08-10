@@ -14,7 +14,7 @@ In Visual Studio, click Tools/Extension and Updates.
 Navigate to Tools/Online, then search for "NuGet Package Manager for Visual Studio" and click Download.
 
 
-If you have a problem with the packages, all needed packages are in packet.references (Click Manage NuGetPackages from the solution file and install the needed package). 
+If you have a problem with the packages, all needed packages are in packet.references file (Click Manage NuGetPackages from the solution file and install the listed package from there). 
 
 
 ## How to use the Type Provider: 
