@@ -1,4 +1,4 @@
-#How to enable the Type Provider: 
+##How to enable the Type Provider: 
 
 
 You only need to build the project as to obtain a compiled version of the provider 
@@ -7,7 +7,7 @@ Hence, open ScribbleGenerativeTypeProvider and build the solution.
 We use nuget package manager and it will install all needed packages.
 In Visual Studio, click Tools > Extension and Updates.
 
-## Prerequisites: NuGet Package Manager for Visual Studio
+**Prerequisites**: NuGet Package Manager for Visual Studio
 Navigate to Tools/Online, then search for "NuGet Package Manager for Visual Studio" and click Download.
 If you have a problem with the packages, all needed packages are in packet.references (Click Manag). 
 
