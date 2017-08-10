@@ -61,4 +61,11 @@ Instantiate the Type Provider
 
 
 
+Use the generated types: 
+
+    let protocol = new Fib()
+    let sessionChannel = protocol.Start()
+
+
+
 
