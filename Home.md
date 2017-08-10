@@ -35,7 +35,7 @@ Do the following:
 * From the command line run the command : 
     `.\local.cmd` 
 
-**Prerequisites** curl
+**Prerequisites:** curl
 
 ## Examples
 Let’s look at the Fibonacci example. You can find it in the Example folder: 
