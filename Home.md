@@ -46,4 +46,4 @@ For example,
 
 Then open the type provider module: 
 
-    `open ScribbleGenerativeTypeProvider`
+    open ScribbleGenerativeTypeProvider
