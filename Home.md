@@ -3,7 +3,7 @@
 
 You only need to build the project as to obtain a compiled version of the provider 
 (Sast.dll). You need that in order to reference the type provider. 
-Hence, open ScribbleGenerativeTypeProvider and build the solution. 
+Open ScribbleGenerativeTypeProvider and build the solution. 
 We use nuget package manager and it will install all needed packages.
 In Visual Studio, click Tools > Extension and Updates.
 
