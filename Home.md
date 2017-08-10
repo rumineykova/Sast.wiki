@@ -24,7 +24,7 @@ There are several option for using the type provider and Scribble.
 You can give a file containing an fsm obtained from projecting the protocol
 
 **Option 2: LocalExecutable**
-Yuo can use local installation of Scribble. 
+You can use local installation of Scribble. 
 In the config file, you need to specify the path to scribble.bat file (that runs the local version of Scribble and returns an fsm, see the example section below). Make sure you have a scribble.bat. 
  
 **Option: WebAPI**
