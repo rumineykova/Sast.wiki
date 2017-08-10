@@ -18,21 +18,22 @@ If you have a problem with the packages, all needed packages are in packet.refer
 
 
 ## How to use the Type Provider: 
-**Option 1: ScribbleSource.FILE**
-as a first parameter give a file containing an fsm obtained from projecting the protocol
+There are several option for using the type provider and Scribble. 
 
-**Option 2: ScribbleSource.LocalExecutable**
-This option uses a local intallation of Scribble. 
-In the config file, you need to specify the path to scribble.bat file (that runs the local version of Scribble and resturns and fsm)
+**Option 1: FILE**
+You can give a file containing an fsm obtained from projecting the protocol
+
+**Option 2: LocalExecutable**
+Yuo can use local installation of Scribble. 
+In the config file, you need to specify the path to scribble.bat file (that runs the local version of Scribble and returns an fsm, see the example section below). Make sure you have a scribble.bat. 
  
-**Option: ScribbleSource.WebAPI**
-Uses the online version of Scribble. 
+**Option: WebAPI**
+You can use the online version of Scribble. 
 You need to start locally a web service that connects to it. 
-The steps are
-Clone/download https://github.com/Lleutch/ScribbleApi
-From the command line run the command : 
+Do the following: 
+** Clone/download https://github.com/Lleutch/ScribbleApi
+** From the command line run the command : 
     `.\local.cmd` 
-
 ## Prerequisites: curl
 
 ## Examples
