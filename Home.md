@@ -8,10 +8,14 @@ Open Sast.sln in Visual Studio and build the solution.
 **Prerequisites**: NuGet Package Manager for Visual Studio
 
 We use nuget package manager and it will install all needed packages.
-In Visual Studio, click Tools > Extension and Updates.
 
+To get NuGet: 
+
+In Visual Studio, click Tools/Extension and Updates.
 Navigate to Tools/Online, then search for "NuGet Package Manager for Visual Studio" and click Download.
-If you have a problem with the packages, all needed packages are in packet.references (Click Manag). 
+
+
+If you have a problem with the packages, all needed packages are in packet.references (Click Manage NuGetPackages from the solution file and install the needed package). 
 
 
 ## How to use the type Provider: 
