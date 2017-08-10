@@ -50,14 +50,13 @@ Then open the type provider module:
 
 Instantiate the Type Provider
 
-    type Fib = 
-    Provided.TypeProviderFile<"C:/Users/rn710/Repositories/scribble-java/Fib.scr" // Fully specified path to the scribble file
-                               ,"Adder" // name of the protocol
-                               ,"C" // local role
-                               ,"../../../Examples/Fibonacci/config.yaml" // config file containing IP and port for each role and the path to the scribble script
-                               ,Delimiter=delims 
-                               ,TypeAliasing=typeAliasing // give mapping from scribble base files to F# types
-                               ,ScribbleSource = ScribbleSource.LocalExecutable> // choose one of the following options: (LocalExecutable | WebAPI | File)
+    type Fib = Provided.TypeProviderFile<
+    "C:/Users/rn710/Repositories/scribble-java/Fib.scr" // Fully specified path to the scribble file,"Adder" // name of the protocol
+     ,"C" // local role
+     ,"../../../Examples/Fibonacci/config.yaml" // config file containing IP and port for each role and the path to the scribble script
+     ,Delimiter=delims 
+     ,TypeAliasing=typeAliasing // give a mapping from scribble types to F# types
+     ,ScribbleSource = ScribbleSource.LocalExecutable> // choose one of the following options: (LocalExecutable | WebAPI | File)
 
 
 
