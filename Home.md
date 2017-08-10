@@ -7,8 +7,7 @@ Open Sast.sln in Visual Studio and build the solution.
 
 **Prerequisites**: NuGet Package Manager for Visual Studio
 
-We use nuget package manager and it will install all needed packages.
-
+We use nuget package manager to manage project dependencies.
 To get NuGet: 
 
 In Visual Studio, click Tools/Extension and Updates.
