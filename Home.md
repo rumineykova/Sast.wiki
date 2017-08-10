@@ -41,6 +41,9 @@ Do the following:
 Let’s look at the Fibonacci example. You can find it in the Example folder: 
 First, specify the path to the ScribbleGenerativeTypeProvider.dll
 For example, 
-    `#r "../../src/Sast/bin/Debug/Sast.dll"`
-Then instantiate the type provider: 
 
+    `#r "../../src/Sast/bin/Debug/Sast.dll"`
+
+Then open the type provider module: 
+
+    `open ScribbleGenerativeTypeProvider`
