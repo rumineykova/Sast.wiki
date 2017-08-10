@@ -31,8 +31,8 @@ In the config file, you need to specify the path to scribble.bat file (that runs
 You can use the online version of Scribble. 
 You need to start locally a web service that connects to it. 
 Do the following: 
-** Clone/download https://github.com/Lleutch/ScribbleApi
-** From the command line run the command : 
+* Clone/download https://github.com/Lleutch/ScribbleApi
+* From the command line run the command : 
     `.\local.cmd` 
 ## Prerequisites: curl
 
