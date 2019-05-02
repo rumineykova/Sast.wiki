@@ -26,10 +26,11 @@ add/change the optional argument ``ScribbleSource``.
                                               
 # Using the Type Provider:  
 *  clone from: https://github.com/rumineykova/Sast
-branch: master
-install dependencies: 
+  * branch: master 
+  * tag: beta . 
+* install dependencies: 
 ``.paket/paket.exe install ``
-This should hopefully install all the needed dependencies 
+This should install all needed dependencies 
 
 * build the project (with a debug option)
 * you can test the code generation and execution by opening: 
