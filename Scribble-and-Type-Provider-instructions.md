@@ -15,7 +15,8 @@ For example:
 
 # You do not need Scribble to test the type provider! 
 The type provider works with either Scribble or with a local CSFM file.   
-* Examples of such files can be found in the FSMs folder under every Example.   
+* Examples of such files can be found in the FSMs folder under every Example.  
+For example: see Examples/Adder/FSM/FsmAsstC.txt (the file has a .dot representation of the CFSM for the role C)  
 * To modify the type provider to work with a local file and not with Scribble modify:  
 as a first argument gave the path to the FSM file (and not a path to a Scribble file).   
 add/change the optional argument ``ScribbleSource``.    
