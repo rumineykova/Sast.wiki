@@ -1,10 +1,10 @@
 # How to install Scribble: 
-repo: https://github.com/rumineykova/scribble-java.git
-branch: ext-annot
+* repo: https://github.com/rumineykova/scribble-java.git
+* branch: ext-annot
 
-add scribble to your path or set scribble as an environmental variable:  
-name: scribble
-path: the path to the scribblecass.bat file which is in the parent scribble-java directory
+* add scribble to your path or set scribble as an environmental variable:  
+  * name: scribble
+  * path: the path to the scribblecass.bat file which is in the parent scribble-java directory
 
 # How to test that Scribble is working: 
 Execute the following: 
@@ -14,14 +14,14 @@ For example:
 ``scribble Adder.scr -ass Adder -ass-fsm A -Z3 ``
 
 # You do not need Scribble to test the type provider! 
-The type provider works with either Scribble or with a local CSFM file. 
-Examples of such files can be found in the FSMs folder under every Example. 
-To modify the type provider to work with a local file and not with Scribble modify: 
-as a first argument gave the path to the FSM file (and not a path to a Scribble file)
-add/change the optional argument ScribbleSource.
-for a FSM file it is should be:  ScribbleSource= ScribbleSource.File 
-the default option is (to work with a locally installed Scribble): 
-ScribbleSource = ScribbleSource.LocalExecutable
+The type provider works with either Scribble or with a local CSFM file.   
+* Examples of such files can be found in the FSMs folder under every Example.   
+* To modify the type provider to work with a local file and not with Scribble modify:  
+as a first argument gave the path to the FSM file (and not a path to a Scribble file).   
+add/change the optional argument ``ScribbleSource``.    
+ * for a FSM file it is should be:  `` ScribbleSource= ScribbleSource.File ``
+ * the default option is (to work with a locally installed Scribble): 
+`` ScribbleSource = ScribbleSource.LocalExecutable ``
                                               
 # Using the Type Provider:  
 *  clone from: https://github.com/rumineykova/Sast
