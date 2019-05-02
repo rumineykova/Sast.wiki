@@ -1,6 +1,6 @@
 # How to install Scribble: 
 * repo: https://github.com/rumineykova/scribble-java.git
-* branch: ext-annot
+  * branch: ext-annot
 
 * add scribble to your path or set scribble as an environmental variable:  
   * name: scribble
