@@ -37,3 +37,30 @@ This should install all needed dependencies
 
 ``Examples/Adder/Scripts/AdderServer.fsx and  
 Examples/Adder/Scripts/AdderClient.fsx ``
+
+# Using the Type Provider (erased with events):
+*  clone from: https://github.com/rumineykova/Sast
+   * branch: events 
+ 
+* install dependencies: 
+``.paket/paket.exe install ``
+This should install all needed dependencies 
+
+* build the project (with a debug option)
+* you can test the code generation and execution by opening: 
+
+``Examples/Fibonacci/Scripts/AdderServer.fsx and  
+
+* Note that the script expects a config file (Examples/Fibonacci/Scripts/ConfigC.fsx)
+below is an example content of such file: 
+`` 
+Partners:
+    - Name: S
+      IP: 127.0.0.1
+      Port: 5005
+
+LocalRole:
+  Name: C
+  IP: 127.0.0.1
+  Port: 5006
+``  
