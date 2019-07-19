@@ -49,7 +49,7 @@ This should install all needed dependencies
 * build the project (with a debug option)
 * you can test the code generation and execution by opening: 
 
-``Examples/Fibonacci/Scripts/AdderServer.fsx and  
+``Examples/Fibonacci/Scripts/FibClient.fsx ``
 
 * Note that the script expects a config file (Examples/Fibonacci/Scripts/ConfigC.fsx)
 below is an example content of such file: 
@@ -63,4 +63,4 @@ LocalRole:
   Name: C
   IP: 127.0.0.1
   Port: 5006
-``  
+`` 
