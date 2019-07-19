@@ -53,6 +53,7 @@ This should install all needed dependencies
 
 * Note that the script expects a config file (Examples/Fibonacci/Scripts/ConfigC.fsx)
 below is an example content of such file: 
+
 `` 
 Partners:
     - Name: S
