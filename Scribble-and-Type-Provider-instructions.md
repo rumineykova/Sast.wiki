@@ -24,7 +24,7 @@ add/change the optional argument ``ScribbleSource``.
  * the default option is (to work with a locally installed Scribble): 
 `` ScribbleSource = ScribbleSource.LocalExecutable ``
                                               
-# Using the Type Provider:  
+# Using the Type Provider (generative):  
 *  clone from: https://github.com/rumineykova/Sast
    * branch: master 
    * tag: beta  
@@ -54,7 +54,7 @@ This should install all needed dependencies
 * Note that the script expects a config file (Examples/Fibonacci/Scripts/ConfigC.fsx)
 below is an example content of such file: 
 
-`` 
+``` 
 Partners:
     - Name: S
       IP: 127.0.0.1
@@ -64,4 +64,4 @@ LocalRole:
   Name: C
   IP: 127.0.0.1
   Port: 5006
-`` 
+```
