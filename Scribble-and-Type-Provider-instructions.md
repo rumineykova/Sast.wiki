@@ -51,7 +51,7 @@ This should install all needed dependencies
 
 ``Examples/Fibonacci/Scripts/FibClient.fsx ``
 
-* Note that the script expects a config file (Examples/Fibonacci/Scripts/ConfigC.fsx)
+* Note that the script expects a config file (Examples/Fibonacci/Config/ConfigC.yaml)
 below is an example content of such file: 
 
 ``` 
@@ -65,3 +65,5 @@ LocalRole:
   IP: 127.0.0.1
   Port: 5006
 ```
+
+* ``Examples/Fibonacci/Config/ConfigC.yaml`` is in the repository as an example. As a general practice such config files should not be added to the repository (please configure your .gitignore to account for that).
