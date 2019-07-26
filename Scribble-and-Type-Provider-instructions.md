@@ -5,9 +5,8 @@
 * build scribble 
 `` mvn clean install -Dmaven.test.skip=true -Dlicense.skip ``
 * Extract the lib folder from the zip provided in scribble-dist\target 
-* create an alias that links your local maven repositories to C:\MavenRepositories
-Note: If your username is Usr1 then the local maven repo will most likely be in 
-``C:\Users\{your-username}\.m2``
+* check your local maven repo: 
+Note: The local maven repo will most likely be in ``C:\Users\{your-username}\.m2``
 
 * add scribble to your path or set scribble as an environmental variable:  
   * name: scribble
@@ -15,10 +14,10 @@ Note: If your username is Usr1 then the local maven repo will most likely be in
 
 # How to test that Scribble is working: 
 Execute the following: 
-``scribble Scribble_file -ass ProtocolName -ass-fsm LocalRole -Z3 ``
+``%scribble% Scribble_file -ass ProtocolName -ass-fsm LocalRole -Z3 ``
 
 For example: 
-``scribble Adder.scr -ass Adder -ass-fsm A -Z3 ``
+``%scribble% Adder.scr -ass Adder -ass-fsm A -Z3 ``
 
 # You do not need Scribble to test the type provider! 
 The type provider works with either Scribble or with a local CSFM file.   
