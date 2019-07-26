@@ -2,6 +2,13 @@
 * repo: https://github.com/rumineykova/scribble-java.git
   * branch: ext-annot
 
+* build scribble 
+`` mvn clean install -Dmaven.test.skip=true -Dlicense.skip ``
+* Extract the lib folder from the zip provided in scribble-dist\target 
+* create an alias that links your local maven repositories to C:\MavenRepositories
+Note: If your username is Usr1 then the local maven repo will most likely be in 
+``C:\Users\{your-username}\.m2``
+
 * add scribble to your path or set scribble as an environmental variable:  
   * name: scribble
   * path: the path to the scribblecass.bat file which is in the parent scribble-java directory
