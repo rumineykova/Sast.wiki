@@ -10,14 +10,14 @@ Note: The local maven repo will most likely be in ``C:\Users\{your-username}\.m2
 
 * add scribble to your path or set scribble as an environmental variable:  
   * name: scribble
-  * path: the path to the scribblecass.bat file which is in the parent scribble-java directory
+  * path: the path to the scribblecass.bat file,  which is in the parent scribble-java directory (the path should include the file name)
 
 # How to test that Scribble is working: 
 Execute the following: 
-`` scribblecass.bat Scribble_file -ass ProtocolName -ass-fsm LocalRole -Z3 ``
+`` %scribble% Scribble_file -ass ProtocolName -ass-fsm LocalRole -Z3 ``
 
 For example: 
-`` scribblecass.bat Adder.scr -ass Adder -ass-fsm A -Z3 ``
+`` %scribble% Adder.scr -ass Adder -ass-fsm A -Z3 ``
 
 # You do not need Scribble to test the type provider! 
 The type provider works with either Scribble or with a local CSFM file.   
