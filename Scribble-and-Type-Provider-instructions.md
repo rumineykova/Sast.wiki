@@ -4,7 +4,7 @@
 
 * build scribble 
 `` mvn clean install -Dmaven.test.skip=true -Dlicense.skip ``
-* Extract the lib folder from the zip provided in scribble-dist\target 
+* Extract the lib folder from the zip provided in scribble-dist\target (All .jars should be in scribble-java\scribble-dist\target\lib folder)
 * check your local maven repo: 
 Note: The local maven repo will most likely be in ``C:\Users\{your-username}\.m2``
 
@@ -14,10 +14,10 @@ Note: The local maven repo will most likely be in ``C:\Users\{your-username}\.m2
 
 # How to test that Scribble is working: 
 Execute the following: 
-``%scribble% Scribble_file -ass ProtocolName -ass-fsm LocalRole -Z3 ``
+`` scribblecass.bat Scribble_file -ass ProtocolName -ass-fsm LocalRole -Z3 ``
 
 For example: 
-``%scribble% Adder.scr -ass Adder -ass-fsm A -Z3 ``
+`` scribblecass.bat Adder.scr -ass Adder -ass-fsm A -Z3 ``
 
 # You do not need Scribble to test the type provider! 
 The type provider works with either Scribble or with a local CSFM file.   
